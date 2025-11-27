@@ -1,0 +1,269 @@
+.artist-detail-container {
+  width: 100%;
+  min-height: 100vh;
+  color: white;
+  background-color: #0e0e0e;
+}
+
+/* Banner Section */
+.artist-banner {
+  width: 100%;
+  height: 250px;
+  position: relative;
+  background: linear-gradient(180deg, #222, #111);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-overlay {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.artist-name-detail {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.artist-center-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  object-fit: cover;
+}
+
+/* Songs list */
+.artist-songs-list {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.song-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e1e2f;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.song-info {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.song-title {
+  font-weight: bold;
+}
+
+.song-singer {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.song-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.song-actions button {
+  font-size: 18px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: #ffffff;
+  transition: color 0.3s;
+}
+
+.song-actions button.heart.active {
+  color: red;
+}
+
+.song-actions button.play.active {
+  color: #1db954;
+}
+
+.song-actions button.add {
+  color: #1db954;
+  transition: color 0.3s;
+}
+
+.song-actions button.add:hover {
+  color: #22ff66;
+}
+
+.song-actions button.heart {
+  font-size: 18px;
+}
+
+/* Dropdown for adding to playlist */
+.dropdown-container {
+  position: relative;
+  display: inline-block;
+}
+
+.playlist-dropdown {
+  position: absolute;
+  top: 35px;
+  right: 0;
+  background: #222;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 5px;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  min-width: 160px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.playlist-dropdown button {
+  background: transparent;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.playlist-dropdown button:hover {
+  background: #1db954;
+  color: #000;
+  border-radius: 6px;
+}
+
+.no-playlist {
+  color: #aaa;
+  padding: 8px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Bottom Player */
+.bottom-player {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #181818;
+  padding: 15px;
+  border-top: 1px solid #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.player-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 15px;
+}
+
+.progress-wrapper {
+  width: 50%;
+  display: flex;
+  justify-content: flex-start;
+  margin-left: 20px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  border-radius: 5px;
+  background: #555;
+  appearance: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.progress-bar::-webkit-slider-thumb {
+  appearance: none;
+  height: 14px;
+  width: 14px;
+  border-radius: 50%;
+  background: #1db954;
+  cursor: pointer;
+}
+
+.progress-value {
+  margin-top: 5px;
+  color: #1db954;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.main-buttons {
+  margin-top: 10px;
+  display: flex;
+  gap: 15px;
+}
+
+.main-buttons button {
+  font-size: 22px;
+  color: white;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Header Section */
+.artist-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.artist-header h2 {
+  font-size: 40px;
+  font-weight: 800;
+  color: #1db954;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.back-btn {
+  position: absolute;
+  left: 20px;
+  top: 15px;
+  background-color: transparent;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s ease;
+}
+
+.song-player {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 40px auto;
+  text-align: center;
+  padding: 20px;
+  background-color: #141414;
+  border-radius: 10px;
+  width: 70%;
+  box-shadow: 0 0 15px rgba(175, 56, 129, 0.4);
+}
+
+.song-player audio {
+  width: 80%;
+  margin-top: 10px;
+  outline: none;
+  border-radius: 5px;
+}
